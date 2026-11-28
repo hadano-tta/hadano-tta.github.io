@@ -85,20 +85,6 @@ a {
   text-align: center;
 }
 
-.header-container {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  position: relative;
-}
-
-.header-logo {
-  height: 40px;
-  width: auto;
-  display: block;
-}
-
 /* ==========================
    メインエリア
 ========================== */
